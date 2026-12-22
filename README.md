@@ -3,7 +3,9 @@ Train a 1D CNN to classify individual heartbeats, and evaluate it on patients th
 
 ## Stack
 Python
+
 wfdb
+
 SciPy
 PyTorch
 scikit-learn
